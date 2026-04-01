@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Organigrama Grupo-LopezRosa</title>
+    <link rel="stylesheet" href="./assets/styles.css" />
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/d3-org-chart@3.0.1"></script>
+    <script src="https://cdn.jsdelivr.net/npm/d3-flextree@2.1.2/build/d3-flextree.js"></script>
+  </head>
+
+  <body>
+    <div class="menu-widget">
+      <button id="menu-toggle">☰</button>
+      <div id="menu-actions" class="menu-hidden">
+        <button onclick="expandAll()">Expandir todo</button>
+        <button onclick="collapseAll()">Colapsar todo</button>
+        <button onclick="horizontalView()">Horizontal</button>
+        <button onclick="compactView()">Compacto</button>
+        <button onclick="fitScreen()">Ajustar pantalla</button>
+        <button onclick="exportCurrent()">Exportar imagen</button>
+        <button onclick="exportFull()">Exportar completo</button>
+        <button onclick="exportSvg()">Exportar SVG</button>
+        <button onclick="exportPdf()">Exportar PDF</button>
+      </div>
+    </div>
+
+    <!-- Organigrama -->
+    <div class="chart-container"></div>
+
+    <!--Return del organigrama -->
+    <script src="./assets/script.js"></script>
+  </body>
+</html>
