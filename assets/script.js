@@ -1,3 +1,48 @@
+// Widget
+let chart = null;
+
+const toggleBtn = document.getElementById("menu-toggle");
+const menu = document.getElementById("menu-actions");
+toggleBtn.addEventListener("click", () => {
+  menu.classList.toggle("menu-hidden");
+});
+
+function expandAll() {
+  chart.expandAll().fit();
+}
+
+function collapseAll() {
+  chart.collapseAll().fit();
+}
+
+function horizontalView() {
+  chart.compact(false).render().fit();
+}
+
+function compactView() {
+  chart.compact(true).render().fit();
+}
+
+function fitScreen() {
+  chart.fit();
+}
+
+function exportCurrent() {
+  chart.exportImg();
+}
+
+function exportFull() {
+  chart.exportImg({ full: true });
+}
+
+function exportSvg() {
+  chart.exportSvg();
+}
+
+function exportPdf() {
+  downloadPdf(chart);
+}
+
 d3.csv(
   "https://docs.google.com/spreadsheets/d/e/2PACX-1vTDvYoHiVDnZKoNEifIR2cY43b7ftf-v4RRSHgdBbE8LXPoX8rKuMs3oi8bu_xuqrkL9YFPegxYzmTq/pub?gid=575959201&single=true&output=csv",
 ).then((data) => {
