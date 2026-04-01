@@ -1,0 +1,55 @@
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background-color: #ffffff;
+}
+
+.menu-widget {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  z-index: 1000;
+}
+
+/* Botón principal */
+#menu-toggle {
+  background-color: #fa8072; /* salmon */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 18px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Contenedor de botones */
+#menu-actions {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  background: white;
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.menu-hidden {
+  display: none !important;
+}
+
+/* Botones internos */
+#menu-actions button {
+  background: #fa8072;
+  color: white;
+  border: none;
+  margin: 5px 0;
+  padding: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+#menu-actions button:hover {
+  background: #e76f61;
+}
