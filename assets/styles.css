@@ -2,6 +2,33 @@ body {
   margin: 0;
   font-family: "Inter", sans-serif;
   background-color: #ffffff;
+  min-height: 100vh; /* Asegura que el body cubra toda la pantalla */
+  position: relative;
+}
+
+/* Capa de marca de agua para el logo */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+
+  background-image: url("./img/logo.png");
+  background-repeat: no-repeat;
+  background-position: center;
+
+  /* Escala de la imagen */
+  background-size: 48%;
+
+  opacity: 0.25;
+
+  /* Evita que el logo interfiera con los clics del organigrama */
+  pointer-events: none;
+
+  /* Envía el logo al fondo de todo */
+  z-index: -1;
 }
 
 .menu-widget {
